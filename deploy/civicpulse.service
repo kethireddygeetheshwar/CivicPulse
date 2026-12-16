@@ -1,0 +1,23 @@
+[Unit]
+Description=CivicPulse API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=civicpulse
+Group=civicpulse
+WorkingDirectory=/opt/civicpulse/backend
+EnvironmentFile=/etc/civicpulse.env
+ExecStart=/usr/bin/java -Xms128m -Xmx512m -jar /opt/civicpulse/backend/target/civicpulse-1.0.0.jar
+Restart=on-failure
+RestartSec=5
+SuccessExitStatus=143
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/civicpulse
+UMask=0022
+
+[Install]
+WantedBy=multi-user.target

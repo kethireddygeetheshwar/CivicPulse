@@ -1,0 +1,19 @@
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/civicpulse}
+      auto-index-creation: false
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: 8080
+  error:
+    include-message: never
+app:
+  upload:
+    dir: ${UPLOAD_DIR:/var/lib/civicpulse/uploads}
+  verification-threshold: 3
+  duplicate-radius-meters: 50

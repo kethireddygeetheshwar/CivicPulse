@@ -1,0 +1,6 @@
+{
+  "name": "civicpulse-web", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": { "dev": "vite --host 127.0.0.1", "build": "vite build", "preview": "vite preview", "test": "node --test src/api.test.js" },
+  "dependencies": { "bootstrap": "^5.3.8", "react": "^19.2.0", "react-dom": "^19.2.0", "leaflet": "^1.9.4" },
+  "devDependencies": { "@vitejs/plugin-react": "^4.7.0", "vite": "^6.4.1", "tailwindcss": "^3.4.19", "postcss": "^8.5.6", "autoprefixer": "^10.4.22" }
+}

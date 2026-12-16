@@ -1,0 +1,4 @@
+# Select the local profile in STS: Run Configurations > Spring Boot App > Profile: local.
+app:
+  upload:
+    dir: ${UPLOAD_DIR:./uploads}
